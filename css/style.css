@@ -1,0 +1,65 @@
+/* makes the home page header this color  */
+header {
+background: linear-gradient(to right,blue, pink ), url('your-bg-image.jpg') center/cover no-repeat;
+}
+/* carousel-caption */
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 10px;
+  padding: 10px;
+}
+/* carousel img */
+.carousel-item img {
+  width: 100%;           /* Make image stretch horizontally */
+  height: 400px;         /* Set a fixed height (change as needed) */
+  object-fit: cover;     /* Crops the image to fit without distortion */
+}
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 250px; /* Smaller height on mobile */
+  }
+}
+/* content card img  */
+.card img{
+  width: auto;
+  height: 200px;
+}
+/* accordion color and btn  */
+.accordion-gradient {
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+    font-weight: 600;
+    color: #343a40;
+    border: none;
+    transition: background 0.3s ease;
+  }
+
+.accordion-button:not(.collapsed) {
+    background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    color: #212529;
+    box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.15);
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+/* fade in for the body of the accordion  */
+.accordion-body {
+    background-color: #f8f9fa;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+}
+
+.accordion-item {
+    border: none;
+}
+
